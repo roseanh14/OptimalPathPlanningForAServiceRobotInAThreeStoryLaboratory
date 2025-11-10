@@ -12,7 +12,7 @@ python run.py            # default: A*
 ## Using Dijkstra Instead of A*
 Open `run.py` and set:
 ```python
-ALGORITHM = "dijkstra"
+ALGORITHM = "astar"   # u can try dijkstra too
 ```
 
 ## Expected File Layout
