@@ -1,7 +1,7 @@
 from mapa import get_map
 from vizualizace import visualize_map 
 
-ALGORITHM = "dijkstra"   
+ALGORITHM = "astar"   # u can try dijkstra too
 
 START = (0, 1, 6)
 GOAL  = (2, 1, 13)
